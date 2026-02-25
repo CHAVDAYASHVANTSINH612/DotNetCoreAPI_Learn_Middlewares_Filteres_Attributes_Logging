@@ -1,0 +1,6 @@
+@Learn_DotNetCoreAPI_HostAddress = http://localhost:5137
+
+GET {{Learn_DotNetCoreAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
